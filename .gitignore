@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.db
+data/
+logs/
+quarantine/
+state_manifest.json
+.env
